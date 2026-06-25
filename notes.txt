@@ -1,0 +1,6 @@
+npx create-next-app@latest nextjs-app --typescript
+
+npx next dev --turbo
+
+
+http://localhost:3000
